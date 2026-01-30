@@ -21,9 +21,8 @@ env/
 *.swp
 *.swo
 
-# Jupyter
+# Jupyter checkpoints
 .ipynb_checkpoints/
-*.ipynb
 
 # Data and models
 data/
